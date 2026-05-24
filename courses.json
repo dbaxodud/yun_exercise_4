@@ -40,5 +40,11 @@
     "year": "2026",
     "semester": "2",
     "grade": "A+"
+  },
+  {
+    "course_name": "정보사회와수학",
+    "year": "2026",
+    "semester": "1",
+    "grade": "A+"
   }
 ]
